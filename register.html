@@ -1,0 +1,84 @@
+
+<!DOCTYPE html>
+
+
+<html>
+<head>
+  <style>
+    body{
+      background-image: url('pics/background.jpg');
+    }
+    @font-face{
+        font-family: 'Metrica';
+        src: url('fonts/Metrika.otf') format('opentype');
+    }
+  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Сборник стихов</title>
+<link rel="stylesheet" href="style/style.css">
+<link rel="icon" sizes="32x32" href="./pics/snout.png" type="image/png">
+</head>
+
+<body>
+
+<div class="header">
+  <div class="headText">
+  <h1 id="top">Сборник Сочинений | Алексей Кубрик</h1>
+    <nav>
+    <a href="index.html" id="link">Главная</a>
+    <a href="Info.html" id="link">Информация</a>
+    <a href="DrevesnogoTsveta.html" id="link">Сборник "Древесного цвета"</a>
+    <a href="gallery.html" id="link">Галерея</a>
+    <a href="register.html" id="link">Зарегистрироваться</a>
+  </nav>
+  </div>
+</div>
+
+
+<main class="registrForm">
+<div class="content form">
+  <h2>Форма регистрации</h2>
+        <form class="registerLine" action="">
+            <label for="first">Имя:</label>
+            <input type="text" id="first" name="first" required />
+
+            <label for="last">Фамилия:</label>
+            <input type="text" id="last" name="last" required />
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="password">Пароль:</label>
+            <input type="password" id="password" name="password"
+                   pattern="^(?=.*\d)(?=.*[a-zA-Z])(?=.*[^a-zA-Z0-9])\S{8,}$" 
+                   title="Password must contain at least one number, 
+                           one alphabet, one symbol, and be at 
+                           least 8 characters long" required />
+
+            <label for="repassword">Подтвердите пароль:</label>
+            <input type="password" id="repassword" name="repassword" required />
+
+
+            
+            
+
+            <button type="submit">
+                Отправить
+            </button>
+        </form>
+</div>
+
+</main>
+
+
+
+<div class="footer">
+
+<a href="tel:88005553535"> Contact us!</a>
+<a href="email@gmail.com">Написать письмо</a>
+
+</div>
+
+</body>
+</html>
